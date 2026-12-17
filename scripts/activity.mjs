@@ -23,7 +23,7 @@ const grid = colors.map(()=>[])
 const trail = []
 let best = 0, run = 0, active = 0
 for (const [i,day] of days.entries()) {
-  const x = 24 + Math.floor(i/7)*16, y = 85 + i%7*16
+  const x = 24 + Math.floor(i/7)*16, y = 155 + i%7*16
   grid[levels.indexOf(day.contributionLevel)].push(`M${x} ${y}h12v12h-12Z`)
   if (day.contributionCount) {
     best = Math.max(best, ++run)
@@ -33,10 +33,10 @@ for (const [i,day] of days.entries()) {
 }
 const dates = days[0].date+' — '+days.at(-1).date
 for (const lang of ['en','pt']) {
-  const labels = lang==='en' ? ['contributions','active days','best streak (days)'] :
-    ['contribuições','dias ativos','sequência (dias)']
+  const labels = lang==='en' ? ['contributions','active days','longest run'] :
+    ['contribuições','dias ativos','maior sequência']
   const stats = [totalContributions,active,best]
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
 <title>${stats.map((n,i)=>n+' '+labels[i]).join(' · ')} · ${dates}</title>
 <style>
 @media (prefers-reduced-motion:no-preference) {
@@ -48,10 +48,10 @@ for (const lang of ['en','pt']) {
   }
 }
 </style>
-<rect width="900" height="240" fill="#0A0A0A" rx="10"/>
+<rect width="900" height="330" fill="#0A0A0A" rx="10"/>
 <g fill="#F0EEEB" font-family="Arial,sans-serif">
-${stats.map((n,i)=>`<text x="${24+275*i}" y="54" font-size="38">${n}<tspan dx="10" font-size="21" fill="#BDBDBD">${labels[i]}</tspan></text>`).join('\n')}
-<text x="24" y="222" font-size="17" fill="#BDBDBD">${dates}</text>
+${stats.map((n,i)=>`<text text-anchor="middle" x="${158+292*i}" y="75" font-size="66">${n}${i===2?(lang==="en"?" days":" dias"):""}<tspan x="${158+292*i}" dy="44" font-size="34" fill="#BDBDBD">${labels[i]}</tspan></text>`).join('\n')}
+<text x="24" y="305" font-size="29" fill="#BDBDBD">${dates}</text>
 </g>
 ${grid.map((g,i)=>g.length?`<path fill="${colors[i]}" d="${g.join('')}"/>`:'').join('\n')}
 ${trail.length>1?`<polyline class="snake" opacity="0" points="${trail.join(' ')}" fill="none" stroke="#F0EEEB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="6 106"/>`:''}
