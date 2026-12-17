@@ -1,0 +1,4 @@
+.claude/
+.playwright-cli/
+.local-original/
+preview.html

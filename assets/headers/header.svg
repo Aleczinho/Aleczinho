@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title">
+<title id="title">Alex Davi · Full-stack developer</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .line{animation:draw 2.4s ease-out}
+  @keyframes draw{from{stroke-dasharray:0 1000}to{stroke-dasharray:1000 0}}
+}
+</style>
+<rect width="960" height="268" rx="12" fill="#0A0A0A"/>
+<path d="M46 46h38" stroke="#D32F3F" stroke-width="4"/>
+<text x="98" y="52" fill="#BDBDBD" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">ALECZINHO</text>
+<text x="40" y="163" fill="#F0EEEB" font-family="Georgia,serif" font-size="110" letter-spacing="-4">Alex <tspan font-style="italic">Davi</tspan><tspan fill="#D32F3F">.</tspan></text>
+<text x="46" y="220" fill="#F0EEEB" font-family="Arial,sans-serif" font-size="30">Full-stack developer</text>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M553 218H918M580 232h233" stroke="#59141C"/>
+  <g transform="matrix(1 -.18 0 1 634 74)" stroke="#BDBDBD" stroke-width="1.8">
+    <rect width="196" height="129" rx="8" fill="#141414"/>
+    <rect x="8" y="8" width="180" height="112" rx="4" fill="#0A0A0A" stroke="#858585"/>
+    <path d="M8 30h180M22 19h1m8 0h1m8 0h1"/>
+    <path d="M0 129l75 41h196l-75-41z" fill="#141414"/>
+    <path d="M0 129v5l75 42h196v-6M75 170v6M99 165h53l-17-9H82Z"/>
+    <path d="M32 135h156l30 16H62Z M43 141h156m-147 5h156" stroke="#858585"/>
+    <path d="M25 46l8 6-8 6m14 0h15" stroke="#D32F3F" stroke-width="4"/>
+    <path d="M26 75h44m8 0h38M36 86h23m9 0h21M26 98h42" stroke-width="3"/>
+  </g>
+  <path class="line" d="M525 185c-12-64 182-143 264-149 165-13 107 88-36 144-119 47-218 49-228 5Z" stroke="#D32F3F" stroke-width="2"/>
+  <path fill="#F0EEEB" d="M588 52q1 17 18 18-17 1-18 18-1-17-18-18 17-1 18-18"/>
+  <path fill="#D32F3F" d="M901 86q1 12 13 13-12 1-13 13-1-12-13-13 12-1 13-13"/>
+</g>
+</svg>

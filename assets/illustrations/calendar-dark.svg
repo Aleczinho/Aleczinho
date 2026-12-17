@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-labelledby="t d">
+  <title id="t">Calendar line illustration</title>
+  <desc id="d">Fine line art of a personal calendar with a marked day, for the AgendaLec project.</desc>
+  <defs><style>
+    .s{fill:none;stroke:#BDBDBD;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .r{stroke:#D32F3F}
+    .f{fill:#D32F3F;stroke:none}
+    .m{fill:#59141C;stroke:none}
+    .g{fill:#262626;stroke:none}
+    .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.5s ease-in-out 1}
+    .bl{animation:bl 2.6s steps(1,end) 1}
+    @keyframes tw{0%,100%{opacity:.4;}50%{opacity:1;}}
+    @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){.tw,.bl{animation:none;opacity:1}}
+  </style></defs>
+
+  <!-- calendar body -->
+  <rect class="s" x="36" y="52" width="220" height="182" rx="14"/>
+  <line class="s" x1="36" y1="96" x2="256" y2="96"/>
+  <!-- binding rings -->
+  <line class="s" x1="76" y1="34" x2="76" y2="66"/>
+  <line class="s" x1="160" y1="34" x2="160" y2="66"/>
+  <line class="s r" x1="244" y1="34" x2="244" y2="66"/>
+
+  <!-- header day markers -->
+  <g class="g">
+    <circle cx="72" cy="122" r="3"/><circle cx="112" cy="122" r="3"/><circle cx="152" cy="122" r="3"/><circle cx="192" cy="122" r="3"/>
+  </g>
+  <circle class="f" cx="232" cy="122" r="3"/>
+
+  <!-- day grid -->
+  <g class="g">
+    <rect x="58" y="142" width="28" height="20" rx="5"/><rect x="98" y="142" width="28" height="20" rx="5"/><rect x="138" y="142" width="28" height="20" rx="5"/>
+    <rect x="218" y="142" width="28" height="20" rx="5"/>
+    <rect x="58" y="174" width="28" height="20" rx="5"/><rect x="178" y="174" width="28" height="20" rx="5"/><rect x="218" y="174" width="28" height="20" rx="5"/>
+    <rect x="98" y="206" width="28" height="20" rx="5"/><rect x="138" y="206" width="28" height="20" rx="5"/><rect x="218" y="206" width="28" height="20" rx="5"/>
+  </g>
+  <rect class="m" x="178" y="142" width="28" height="20" rx="5"/>
+  <rect class="m" x="58" y="206" width="28" height="20" rx="5"/>
+  <rect class="f" x="138" y="174" width="28" height="20" rx="5"/>
+  <circle class="f bl" cx="152" cy="184" r="2.2"/>
+
+  <!-- week bar -->
+  <rect class="m" x="216" y="122" width="24" height="3" rx="1.5" opacity="0.9"/>
+
+  <!-- decorative -->
+  <path class="tw" transform="translate(292 60)" d="M0,-13 Q1,-1 13,0 Q1,1 0,13 Q-1,1 -13,0 Q-1,-1 0,-13Z" fill="#D32F3F"/>
+  <path d="M284 148 Q296 160 284 172" class="s r"/>
+  <path d="M290 156 Q298 164 290 172" class="s" opacity="0.5"/>
+</svg>
