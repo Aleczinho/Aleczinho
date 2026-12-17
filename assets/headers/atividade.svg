@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="800" height="90">
+<title>Atividade no GitHub</title>
+<defs>
+  <linearGradient id="bg">
+    <stop stop-color="#59141C"/><stop offset=".38" stop-color="#191012"/><stop offset=".85" stop-color="#0A0A0A"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="90" rx="10" fill="url(#bg)"/>
+<text x="25" y="58" font-family="Georgia,serif" font-size="39" font-style="italic" fill="#FFB3B9">03</text>
+<path d="M96 23v44" stroke="#D32F3F" stroke-width="2"/>
+<text x="122" y="60" font-family="Georgia,serif" font-size="45" fill="#F0EEEB">Atividade no GitHub</text>
+<path d="M600 45h90" stroke="#59141C" stroke-width="2"/>
+<path d="M2 28h15l7-19 12 34 8-21 5 6h14" transform="translate(709 21)" fill="none" stroke="#E65A66" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</svg>

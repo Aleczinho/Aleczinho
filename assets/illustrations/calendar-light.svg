@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-labelledby="t d">
-  <title id="t">Calendar line illustration</title>
-  <desc id="d">Fine line art of a personal calendar with a marked day, for the AgendaLec project. (light variant).</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-labelledby="t">
+  <title id="t">Calendário com uma data marcada</title>
   <defs><style>
     .s{fill:none;stroke:#6b675f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
     .r{stroke:#A51D2D}

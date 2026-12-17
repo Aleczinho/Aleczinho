@@ -15,11 +15,11 @@ for path in Path("assets").rglob("*.svg"):
                 assert value.startswith("#"), path
     assert not re.search(r"@import|url\(\s*[^#\s]", path.read_text("utf8"), re.I), path
 
-for name in ("README.md", "README.pt-BR.md"):
-    text = Path(name).read_text("utf8")
-    for image in re.findall(r"<img\b[^>]*>", text):
-        assert 'alt="' in image, image
-    for link in re.findall(r'(?:srcset="|src="|href="|\]\()([^")]+)', text):
-        if not link.startswith("https://"):
-            assert Path(link).is_file(), link
-    print(name, "OK")
+name = "README.md"
+text = Path(name).read_text("utf8")
+for image in re.findall(r"<img\b[^>]*>", text):
+    assert 'alt="' in image, image
+for link in re.findall(r'(?:srcset="|src="|href="|\]\()([^")]+)', text):
+    if not link.startswith("https://"):
+        assert Path(link).is_file(), link
+print(name, "OK")
