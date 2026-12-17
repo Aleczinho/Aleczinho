@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-labelledby="t d">
-  <title id="t">AI conversation interface illustration</title>
-  <desc id="d">Fine line art of a conversation panel with a typing indicator, for the Chat Omnia collaboration.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-labelledby="t">
+  <title id="t">Conversa com indicador de digitação</title>
   <defs><style>
     .s{fill:none;stroke:#BDBDBD;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
     .r{stroke:#D32F3F}

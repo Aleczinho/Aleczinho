@@ -1,6 +1,6 @@
 # Revisão pública de 17/12/2026
 
-Antes da criação de Aleczinho/Aleczinho havia dez repositórios públicos. O perfil exibia repositórios populares. Sugestão de fixação manual, nesta ordem, AgendaLec, chat-mia e projeto-clinica. Bio sugerida para revisão pessoal — “Desenvolvedor full stack em formação. Crio o AgendaLec e colaboro no Chat Omnia com TypeScript, Node.js e PostgreSQL.”
+Antes da criação de Aleczinho/Aleczinho havia dez repositórios públicos. O perfil exibia repositórios populares. Sugestão de fixação manual, nesta ordem, AgendaLec, chat-mia e projeto-clinica. Bio sugerida para revisão pessoal — “DevOps em formação. Automatizo testes e implantações com GitHub Actions, Docker e Portainer. Desenvolvo o AgendaLec e colaboro no Chat Omnia.”
 
 O rascunho local ocultava a troca de idioma, repetia os projetos e apontava para métricas ausentes. A revisão prioriza exemplos verificáveis e um calendário local. O histórico público confirma a estrutura inicial, CI e trabalho com SSE. A autoria individual do SDK ficou pendente. Não foi localizado um endereço de demonstração público do AgendaLec nos metadados ou no README.
 

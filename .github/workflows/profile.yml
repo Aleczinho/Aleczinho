@@ -33,7 +33,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - run: python3 scripts/check.py
       - run: |
-          git add assets/generated/activity-{en,pt}.svg
+          git add assets/generated/activity-pt.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
