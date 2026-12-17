@@ -41,7 +41,7 @@ No **GitHub Actions**, valido a aplicação e o backup em um banco temporário. 
 <summary>Ver o calendário do AgendaLec</summary>
 
 [![Visão mensal do AgendaLec com seis compromissos de exemplo](assets/projects/agendalec/calendar.png)](assets/projects/agendalec/calendar.png)
-<sub>AgendaLec em execução local com compromissos fictícios.</sub>
+<sub>AgendaLec em execução local, com compromissos fictícios e cores personalizadas para o portfólio.</sub>
 
 </details>
 
